@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ares7-projet.netlify.app/sitemap.xml
