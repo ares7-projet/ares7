@@ -29,5 +29,9 @@ There is room on board, but the radiation dose received on a mission exceeds the
 No halo: established (vacuum does not scatter light). Bright light: plausible. Colour: to be demonstrated (*Physique & lumière*).
 **Challenge:** predict the actual colour from the physics of the plasma.
 
+## 7. The nozzle-to-structure junction 🔵 (raised on a forum)
+The magnetic nozzle (the cusp at the reactor pole) joins a structure that also produces its own field. The resulting field in that region has been neither drawn nor computed, and plasma detachment has not been checked there (dossier: *Études ouvertes*, study 1). Raised on the French forum Forum de la Conquête Spatiale on 5 December 2026.
+**Challenge:** simulate the magnetic field (edges + cusp) and the particle trajectories in that region, with a free tool, to tell whether the plasma detaches.
+
 ---
 To take part: open an **issue** with the challenge number in the title. English or French.

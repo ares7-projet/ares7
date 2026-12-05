@@ -1208,6 +1208,11 @@ window.ARES7 = {
      "html": "<b>Question :</b> le plasmoïde éjecté doit se décrocher des lignes de champ. <b>Critère corrigé :</b> ce n'est PAS « r_L ≥ R » (faux), mais un critère <strong>dynamique super-Alfvénique</strong> : v_A = B/√(µ₀ρ) ≈ <strong>70 km/s</strong> → le jet à 150 km/s est déjà à <strong>Mach_A ≈ 2,1</strong>, il étire les lignes de champ → détachement plausible <em>plus tôt</em> que le seuil retenu auparavant. <b>Mais le vrai nœud = les électrons :</b> r_L(e⁻) ≈ 0,3 mm (100 eV, 0,1 T) → tournent ~3600× plus vite que les He²⁺ autour des lignes de champ (fréquence de giration) → champ ambipolaire qui <strong>rappelle le jet</strong>. Il faut un jet <strong>quasi-neutre</strong> (électrons emportés, zéro charge d'espace) — LE problème ouvert des tuyères magnétiques. <b>Piste de résolution :</b> le <strong>plasmoïde (FRC)</strong> est quasi-neutre <em>par construction</em> (il emporte ses électrons) → il s'auto-détache ; c'est <strong>pourquoi on choisit le plasmoïde plutôt qu'un faisceau d'ions nu</strong> (qui, lui, subit le rappel ambipolaire). Démontré à petite échelle (ELF/FRC), TRL bas. <span class=\"badge blue\">🔵 plausible — plus un mur net</span>. <b>→ lié à 4.</b>"
     },
     {
+     "type": "callout",
+     "h": "blue",
+     "html": "<b>Remarque extérieure (Forum de la Conquête Spatiale, 05/12/2026) :</b> la <strong>zone de raccordement</strong> entre la tuyère (cusp du pôle réacteur) et le <strong>champ propre de la structure géodésique</strong> n'est ni dessinée ni calculée : le champ résultant y est inconnu, et le détachement n'est pas vérifié dans cette géométrie réelle. <b>Il manque :</b> un schéma de la tuyère et de son raccord, une carte du champ magnétique (arêtes + cusp) et un suivi de particules. <span class=\"badge blue\">🔵 non étudié</span> <b>→ défi 7 sur <a href=\"https://github.com/ares7-projet/ares7/blob/main/DEFIS.md\">GitHub</a>.</b>"
+    },
+    {
      "type": "heading",
      "html": "2. Thermique de l'arête <span class=\"badge yellow\">🟡</span>"
     },

@@ -29,5 +29,9 @@ La place existe, mais la dose de radiation reçue en mission dépasse les limite
 Sans halo : acquis (le vide ne diffuse pas la lumière). Lumière vive : plausible. Couleur : à démontrer (*Physique & lumière*).
 **Défi :** prédire la couleur réelle à partir de la physique du plasma.
 
+## 7. Le raccordement tuyère ↔ structure 🔵 (remarque du forum)
+La tuyère magnétique (le cusp du pôle réacteur) se raccorde à une structure qui produit aussi son propre champ. Le champ résultant dans cette zone n'est ni dessiné ni calculé, et le détachement du plasma n'y est pas vérifié (*Études ouvertes*, étude 1). Remarque reçue sur le Forum de la Conquête Spatiale, le 05/12/2026.
+**Défi :** simuler le champ magnétique (arêtes + cusp) et le trajet des particules dans cette zone, avec un outil gratuit, pour dire si le plasma se détache.
+
 ---
 Pour participer : ouvrez une **issue** avec le numéro du défi dans le titre.
